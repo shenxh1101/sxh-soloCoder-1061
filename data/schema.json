@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "name": "id",
+      "type": "INT",
+      "primary_key": true,
+      "auto_increment": true,
+      "nullable": false
+    },
+    {
+      "name": "username",
+      "type": "VARCHAR(50)",
+      "nullable": false
+    },
+    {
+      "name": "email",
+      "type": "VARCHAR(100)",
+      "nullable": false
+    },
+    {
+      "name": "age",
+      "type": "INT",
+      "nullable": true
+    },
+    {
+      "name": "is_active",
+      "type": "BOOLEAN",
+      "nullable": false,
+      "primary_key": false
+    },
+    {
+      "name": "created_at",
+      "type": "DATETIME",
+      "nullable": true
+    }
+  ],
+  "orders": [
+    {
+      "name": "id",
+      "type": "INT",
+      "primary_key": true,
+      "auto_increment": true,
+      "nullable": false
+    },
+    {
+      "name": "user_id",
+      "type": "INT",
+      "nullable": false
+    },
+    {
+      "name": "product_name",
+      "type": "VARCHAR(200)",
+      "nullable": false
+    },
+    {
+      "name": "amount",
+      "type": "DECIMAL(10,2)",
+      "nullable": false
+    },
+    {
+      "name": "status",
+      "type": "VARCHAR(20)",
+      "nullable": false
+    },
+    {
+      "name": "order_date",
+      "type": "DATE",
+      "nullable": true
+    }
+  ],
+  "products": [
+    {
+      "name": "id",
+      "type": "INT",
+      "primary_key": true,
+      "auto_increment": true,
+      "nullable": false
+    },
+    {
+      "name": "name",
+      "type": "VARCHAR(100)",
+      "nullable": false
+    },
+    {
+      "name": "price",
+      "type": "DECIMAL(10,2)",
+      "nullable": false
+    },
+    {
+      "name": "stock",
+      "type": "INT",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "VARCHAR(50)",
+      "nullable": true
+    },
+    {
+      "name": "description",
+      "type": "TEXT",
+      "nullable": true
+    }
+  ]
+}
